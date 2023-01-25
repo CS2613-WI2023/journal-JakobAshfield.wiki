@@ -1,1 +1,0 @@
-[Python](https://github.com/CS2613-WI2023/journal-JakobAshfield/wiki/Python)
