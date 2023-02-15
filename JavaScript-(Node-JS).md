@@ -1,5 +1,5 @@
 ## Syntax and Semantics
-JavaScript is a high-level, dynamic, weakly typed, and interpreted language. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
+JavaScript has similar syntax rules to Java. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
 
 ### Operators
 Operators are symbols or keywords that perform certain operations on values. JavaScript has several types of operators, including arithmetic, assignment, and logic operators.
@@ -65,6 +65,22 @@ var: This keyword has been used to declare variables in JavaScript for a long ti
 let: Introduced in ES6, let allows for block scope, which means that a variable declared with let inside a block (e.g. inside an if statement or loop) is only accessible inside that block. This can help prevent unintended variable reuse or modification. Additionally, let does not allow for redeclaration within the same scope, which can help catch errors early.
 
 const: Also introduced in ES6, const is similar to let in that it allows for block scope and does not allow for redeclaration within the same scope. However, const also has the added feature of being a constant - once a value is assigned to a variable declared with const, it cannot be reassigned. This can be useful for values that should never change, such as mathematical constants or configuration settings.
+
+### File I/O
+File I/O uses a module called fs for file handling. Methods
+* fs.writeFile(): This method is used to write data to a file. It creates a new file if it does not exist, and overwrites the file if it already exists.
+* fs.appendFile(): This method is used to append data to a file. It adds new data to the end of the existing file.
+* fs.readFile(): This method is used to read data from a file.
+* fs.rename(): This method is used to rename a file or move a file to a new location.
+* fs.open(): This method is used to open a file in a specific mode.
+
+
+### Other
+* console.log('string') is used to print values to the terminal
+* when creating Objects you use the constructor() function
+* 
+
+
 
 ## Data Structures and Libraries
 JavaScript has built-in data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
