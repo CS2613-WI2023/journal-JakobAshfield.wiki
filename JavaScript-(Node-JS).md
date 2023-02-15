@@ -1,4 +1,3 @@
-# JavaScript Journal
 ## Syntax and Semantics
 JavaScript is a high-level, dynamic, weakly typed, and interpreted language. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
 
