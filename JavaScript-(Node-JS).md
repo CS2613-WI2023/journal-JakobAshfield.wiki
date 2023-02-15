@@ -59,6 +59,7 @@ console.log(!(x > 3)); // Output: false
 ### keywords
 
 const, var, and let are keywords used in JavaScript to declare variables. They differ in their scope and mutability.
+
 var: This keyword has been used to declare variables in JavaScript for a long time, but it has some quirks that can cause issues. The main issue is that var has function scope, which means that a variable declared with var inside a function is only accessible inside that function. Additionally, var allows for redeclaration and can be hoisted, which can lead to unexpected behavior. It's generally recommended to use let or const instead of var.
 
 let: Introduced in ES6, let allows for block scope, which means that a variable declared with let inside a block (e.g. inside an if statement or loop) is only accessible inside that block. This can help prevent unintended variable reuse or modification. Additionally, let does not allow for redeclaration within the same scope, which can help catch errors early.
