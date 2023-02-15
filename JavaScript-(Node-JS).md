@@ -2,8 +2,6 @@
 ## Syntax and Semantics
 JavaScript is a high-level, dynamic, weakly typed, and interpreted language. It is widely used for developing web applications and is the primary scripting language for web browsers. It has C-like syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
 
-One interesting aspect of JavaScript is its support for closures, which allows a function to access variables from its outer scope. This feature can be used for encapsulation and data hiding.
-
 ## Data Structures and Libraries
 JavaScript has built-in data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
 
@@ -26,13 +24,6 @@ JavaScript is a versatile language that can be used for a variety of purposes, i
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [W3Schools](https://www.w3schools.com/js/)
 
-## Operators
-
-### Arithmetic Operators
-
-### Assignment Operators
-
-### Logic Operators
 
 ## DataTypes
 
