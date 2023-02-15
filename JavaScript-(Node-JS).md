@@ -185,7 +185,7 @@ JavaScript automatically allocates memory when objects are created and frees it 
 JavaScript interacts with other languages through HTTP requests.
 
 ## Summary/Thoughts
-JavaScript is a versatile language that can be used for a variety of purposes, including web development, server-side scripting, and desktop application development. It supports multiple programming paradigms and has a wide range of libraries and frameworks available. JavaScript is an essential language for anyone interested in web development.
+I enjoyed working with one of the worlds most popular languages, in the Node.js Framework. I got to try out a new programming paradigm with asynchronous programming. As well as one of the cooler things I've done in my programming career using the google translate API. It's nice to add a language to my stack, especially if I want to do web dev.
 
 ## References
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
