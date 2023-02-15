@@ -71,6 +71,50 @@ JavaScript has built-in data types such as numbers, strings, booleans, arrays, a
 
 There are also many third-party libraries and frameworks available for JavaScript, such as React, Angular, and jQuery. These libraries provide additional functionality and make it easier to develop complex web applications.
 
+Number Data Type:
+Numbers are used to represent numerical values in JavaScript. They can be integers or floating-point values. Basic mathematical operations such as addition, subtraction, multiplication, and division can be performed on numbers.
+For Example:
+```javascript
+let x = 5;
+let y = 3.14;
+```
+
+String Data Type:
+Strings are used to represent text in JavaScript. They are enclosed in single or double quotes. Various string manipulation functions and operators are available to work with strings.
+For Example:
+```javascript
+let name = "John Smith";
+```
+
+Boolean Data Type:
+Booleans are used to represent true/false values in JavaScript. They are often used in conditional statements to control the flow of a program.
+For Example:
+```javascript
+let isStudent = true;
+```
+
+Array Data Type:
+Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using an index. Various array manipulation functions and methods are available to work with arrays.
+For Example:
+```javascript
+let numbers = [1, 2, 3, 4, 5];
+```
+
+Object Data Type:
+Objects are used to represent complex data structures in JavaScript. They consist of key-value pairs and can contain other objects, arrays, and functions. Objects are commonly used to represent real-world entities such as people, products, and events.
+For Example:
+```javascript
+let person = {
+name: "John Smith",
+age: 30,
+address: {
+street: "123 Main St",
+city: "Anytown",
+state: "CA"
+}
+};
+```
+
 ## Supported Paradigms
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It supports prototypal inheritance and dynamic typing. It also has features for functional programming, such as higher-order functions, anonymous functions, and closures.
 
