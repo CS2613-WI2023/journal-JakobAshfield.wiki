@@ -1,5 +1,5 @@
 ## Syntax and Semantics
-![you may laugh now](https://programmercave0.github.io/blog/2019/12/26/Best-Memes-on-Javascript)
+![you may laugh now](https://programmercave0.github.io/assets/JS-Memes/jsmeme.jpg)
 JavaScript has similar syntax rules to Java. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
 
 ### Operators
@@ -111,6 +111,7 @@ let isStudent = true;
 
 ### Boolean comparison
 ![laugh now!](https://www.freecodecamp.org/news/content/images/2019/07/panel-1-1.png)
+
 Boolean comparison using **==** and **===** are a it special in js. **==** is a loose equality, which does datatype conversion before comparison, allowing "0" == 0 or 0 == [] to be true. **===** does not to type conversion.
 
 ### Array Data Type:
