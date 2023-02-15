@@ -180,9 +180,9 @@ Functional programming is a programming paradigm that focuses on using functions
 Imperative Programming: Imperative programming is a programming paradigm that focuses on describing how a program should accomplish a task. It is based on giving the computer a set of commands to execute in order. It is commonly used for low-level programming, such as system programming and device drivers.
 
 ## Under the Hood
-JavaScript is an interpreted language, which means that the code is executed directly by the browser or a JavaScript engine. The JavaScript engine parses the code, compiles it into byte code, and executes it.
-
-JavaScript can also interact with other languages through its ability to make HTTP requests and manipulate the Document Object Model (DOM) of an HTML document.
+JavaScript is a scripting language, which means that the code is executed directly by the browser or a JavaScript engine.
+JavaScript automatically allocates memory when objects are created and frees it when they are assumed to not used anymore (garbage collection). From my understanding only objects I create are stored in memory and can be accessed, but that is the extent of it.
+JavaScript interacts with other languages through HTTP requests.
 
 ## Summary/Thoughts
 JavaScript is a versatile language that can be used for a variety of purposes, including web development, server-side scripting, and desktop application development. It supports multiple programming paradigms and has a wide range of libraries and frameworks available. JavaScript is an essential language for anyone interested in web development.
