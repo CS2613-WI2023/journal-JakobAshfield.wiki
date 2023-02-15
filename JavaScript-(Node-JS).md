@@ -1,4 +1,5 @@
 ## Syntax and Semantics
+![you may laugh now](https://programmercave0.github.io/blog/2019/12/26/Best-Memes-on-Javascript)
 JavaScript has similar syntax rules to Java. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
 
 ### Operators
