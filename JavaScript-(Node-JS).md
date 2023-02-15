@@ -153,7 +153,13 @@ for (let [key, value] of myMap) {
 ```
 
 ### Libraries
-Some
+Some Libraries I used in the JavaScript assignments are 
+* fs: fs library was used for file handling in JS, as described earlier in the journal
+* Axios: Axios is a promise-based HTTP for node.js and the browser. Primarily used for:
+* * Make [XMLHttpRequests](https://developer.mozilla.org/en-US/docs/Web/API/XMLHttpRequest) from the browser
+* * Make [http](http://nodejs.org/api/http.html) requests from node.js
+* http:
+* readline: 
 
 ## Supported Paradigms
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It also has a few features for functional programming.
@@ -177,3 +183,4 @@ JavaScript is a versatile language that can be used for a variety of purposes, i
 ## References
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [W3Schools](https://www.w3schools.com/js/)
+[Axios](https://axios-http.com/docs/intro)
