@@ -56,7 +56,7 @@ console.log(x < 3 || y > 5); // Output: false
 console.log(!(x > 3)); // Output: false
 ```
 
-### keywords
+### Keywords
 
 const, var, and let are keywords used in JavaScript to declare variables. They differ in their scope and mutability.
 
@@ -107,6 +107,9 @@ For Example:
 ```javascript
 let isStudent = true;
 ```
+
+### Boolean comparison
+Boolean comparison using **==** and **===** are a it special in js. **==** 
 
 ### Array Data Type:
 Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using an index. Various array manipulation functions and methods are available to work with arrays.
