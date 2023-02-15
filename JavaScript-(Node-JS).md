@@ -139,7 +139,7 @@ n JavaScript, the map data type is a collection of key-value pairs where each ke
 
 Here's an example code snippet that demonstrates how to create a map and perform basic operations on it:
 
-```javascrip
+```javascript
 // Creating a new Map object
 let myMap = new Map();
 
@@ -153,32 +153,24 @@ for (let [key, value] of myMap) {
 ```
 
 ## Supported Paradigms
-JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It supports prototypal inheritance and dynamic typing. It also has features for functional programming, such as higher-order functions, anonymous functions, and closures.
+JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It also has a few features for functional programming.
+
+### Asynchronous Programming
+
+### Object-Oriented Programming
+
+### Functional Programming
+
+### Imperative Programming
 
 ## Under the Hood
 JavaScript is an interpreted language, which means that the code is executed directly by the browser or a JavaScript engine. The JavaScript engine parses the code, compiles it into byte code, and executes it.
 
-JavaScript has a garbage collector that automatically manages memory allocation and deallocation. It uses a mark-and-sweep algorithm to identify and remove unused objects.
-
 JavaScript can also interact with other languages through its ability to make HTTP requests and manipulate the Document Object Model (DOM) of an HTML document.
 
-## Summary
+## Summary/Thoughts
 JavaScript is a versatile language that can be used for a variety of purposes, including web development, server-side scripting, and desktop application development. It supports multiple programming paradigms and has a wide range of libraries and frameworks available. JavaScript is an essential language for anyone interested in web development.
 
 ## References
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [W3Schools](https://www.w3schools.com/js/)
-
-### Command Line Input
-
-### Command Line Output
-
-### String formatting
-
-### Operators
-
-### Datatypes
-
-### Control Flow
-
-### Input/Output
