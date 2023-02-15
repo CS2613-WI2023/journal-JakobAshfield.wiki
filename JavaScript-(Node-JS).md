@@ -74,20 +74,19 @@ File I/O uses a module called fs for file handling. Methods
 * fs.rename(): This method is used to rename a file or move a file to a new location.
 * fs.open(): This method is used to open a file in a specific mode.
 
+### String formatting
+"", '', and `` are used for strings in JavaScript, although, `` allows for better user formatting and allows ${variable} to write a variable into a string.
 
 ### Other
 * console.log('string') is used to print values to the terminal
 * when creating Objects you use the constructor() function
-* 
-
-
 
 ## Data Structures and Libraries
 JavaScript has built-in data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
 
 There are also many third-party libraries and frameworks available for JavaScript, such as React, Angular, and jQuery. These libraries provide additional functionality and make it easier to develop complex web applications.
 
-Number Data Type:
+### Number Data Type:
 Numbers are used to represent numerical values in JavaScript. They can be integers or floating-point values. Basic mathematical operations such as addition, subtraction, multiplication, and division can be performed on numbers.
 For Example:
 ```javascript
@@ -95,28 +94,28 @@ let x = 5;
 let y = 3.14;
 ```
 
-String Data Type:
+### String Data Type:
 Strings are used to represent text in JavaScript. They are enclosed in single or double quotes. Various string manipulation functions and operators are available to work with strings.
 For Example:
 ```javascript
 let name = "John Smith";
 ```
 
-Boolean Data Type:
+### Boolean Data Type:
 Booleans are used to represent true/false values in JavaScript. They are often used in conditional statements to control the flow of a program.
 For Example:
 ```javascript
 let isStudent = true;
 ```
 
-Array Data Type:
+### Array Data Type:
 Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using an index. Various array manipulation functions and methods are available to work with arrays.
 For Example:
 ```javascript
 let numbers = [1, 2, 3, 4, 5];
 ```
 
-Object Data Type:
+### Object Data Type:
 Objects are used to represent complex data structures in JavaScript. They consist of key-value pairs and can contain other objects, arrays, and functions. Objects are commonly used to represent real-world entities such as people, products, and events.
 For Example:
 ```javascript
