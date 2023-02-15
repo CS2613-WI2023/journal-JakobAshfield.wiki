@@ -132,31 +132,6 @@ JavaScript is a versatile language that can be used for a variety of purposes, i
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [W3Schools](https://www.w3schools.com/js/)
 
-
-## DataTypes
-
-### Variables
-
-### Arrays
-
-### Dictionaries
-
-### Tuples
-
-## Control Flow 
-
-### If-Else
-
-### Loops
-
-### Functions
-
-## Input/Output
-
-### File Input
-
-### File Output
-
 ### Command Line Input
 
 ### Command Line Output
