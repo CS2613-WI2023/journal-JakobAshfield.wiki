@@ -134,6 +134,24 @@ state: "CA"
 };
 ```
 
+### Map Data Type:
+n JavaScript, the map data type is a collection of key-value pairs where each key can be of any type. It allows you to store and retrieve data based on the keys associated with it. One of the main advantages of using a map is that it provides fast access to its elements, as it uses a hash table internally for storing key-value pairs.
+
+Here's an example code snippet that demonstrates how to create a map and perform basic operations on it:
+
+```javascrip
+// Creating a new Map object
+let myMap = new Map();
+
+// Adding key-value pairs to the map
+myMap.set('name', 'John');
+
+//iterating to print
+for (let [key, value] of myMap) {
+  console.log(key + ' = ' + value);
+}
+```
+
 ## Supported Paradigms
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It supports prototypal inheritance and dynamic typing. It also has features for functional programming, such as higher-order functions, anonymous functions, and closures.
 
