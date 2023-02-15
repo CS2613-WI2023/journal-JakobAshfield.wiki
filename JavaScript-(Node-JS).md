@@ -152,6 +152,9 @@ for (let [key, value] of myMap) {
 }
 ```
 
+### Libraries
+Some
+
 ## Supported Paradigms
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It also has a few features for functional programming.
 
