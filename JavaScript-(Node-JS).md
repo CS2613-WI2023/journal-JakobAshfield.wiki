@@ -1,6 +1,6 @@
 # JavaScript Journal
 ## Syntax and Semantics
-JavaScript is a high-level, dynamic, weakly typed, and interpreted language. It is widely used for developing web applications and is the primary scripting language for web browsers. It has C-like syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
+JavaScript is a high-level, dynamic, weakly typed, and interpreted language. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, control structures, functions, and objects.
 
 ## Data Structures and Libraries
 JavaScript has built-in data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
