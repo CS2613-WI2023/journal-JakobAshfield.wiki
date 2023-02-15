@@ -168,12 +168,16 @@ Some Libraries I used in the JavaScript assignments are
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It also has a few features for functional programming.
 
 ### Asynchronous Programming
+Asynchronous programming is a programming technique that allows multiple tasks to run concurrently without waiting for each other to complete. This is done using asynchronous callbacks or promises. It is commonly used in web development to improve the performance of web applications.
 
 ### Object-Oriented Programming
+OOP is a programming paradigm that revolves around objects. Objects have properties and methods that define their behaviour. OOP allows you to create modular and reusable code, as well as encapsulate data and functionality.
 
 ### Functional Programming
+Functional programming is a programming paradigm that focuses on using functions to solve problems. It emphasizes immutability, pure functions, and higher-order functions. It is commonly used for data processing and analysis.
 
 ### Imperative Programming
+Imperative Programming: Imperative programming is a programming paradigm that focuses on describing how a program should accomplish a task. It is based on giving the computer a set of commands to execute in order. It is commonly used for low-level programming, such as system programming and device drivers.
 
 ## Under the Hood
 JavaScript is an interpreted language, which means that the code is executed directly by the browser or a JavaScript engine. The JavaScript engine parses the code, compiles it into byte code, and executes it.
