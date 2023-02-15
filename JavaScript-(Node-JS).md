@@ -75,7 +75,7 @@ File I/O uses a module called fs for file handling. Methods
 * fs.open(): This method is used to open a file in a specific mode.
 
 ### String formatting
-"", '', and `` are used for strings in JavaScript, although, `` allows for better user formatting and allows ${variable} to write a variable into a string.
+"", '', and \`\` are used for strings in JavaScript, although, \`\` allows for better user formatting and allows ${variable} to write a variable into a string.
 
 ### Other
 * console.log('string') is used to print values to the terminal
