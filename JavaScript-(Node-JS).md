@@ -109,7 +109,7 @@ let isStudent = true;
 ```
 
 ### Boolean comparison
-Boolean comparison using **==** and **===** are a it special in js. **==** 
+Boolean comparison using **==** and **===** are a it special in js. **==** is a loose equality, which does datatype conversion before comparison, allowing "0" == 0 or 0 == [] to be true. **===** does not to type conversion.
 
 ### Array Data Type:
 Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using an index. Various array manipulation functions and methods are available to work with arrays.
@@ -119,7 +119,8 @@ let numbers = [1, 2, 3, 4, 5];
 ```
 
 ### Object Data Type:
-Objects are used to represent complex data structures in JavaScript. They consist of key-value pairs and can contain other objects, arrays, and functions. Objects are commonly used to represent real-world entities such as people, products, and events.
+Objects are used to represent complex data structures in JavaScript, Similar to Java and Python OOP. They consist of key-value pairs and can contain other objects, arrays, and functions. Objects are commonly used to represent real-world entities such as people, products, and events.
+Classes in javascript are are templates for objects.
 For Example:
 ```javascript
 let person = {
