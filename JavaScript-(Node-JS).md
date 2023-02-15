@@ -187,3 +187,5 @@ JavaScript is a versatile language that can be used for a variety of purposes, i
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [W3Schools](https://www.w3schools.com/js/)
 [Axios](https://axios-http.com/docs/intro)
+
+![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
