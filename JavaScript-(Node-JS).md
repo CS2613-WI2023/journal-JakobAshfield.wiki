@@ -76,26 +76,25 @@ const: const is similar to let in that it allows for block scope and does not al
 
 ### File I/O
 File I/O uses a module called fs for file handling. Methods
-* fs.writeFile(): This method is used to write data to a file. It creates a new file if it does not exist, and overwrites the file if it already exists.
-* fs.appendFile(): This method is used to append data to a file. It adds new data to the end of the existing file.
+* fs.writeFile(): This method is used to write data to a file. It creates a new file if it does not exist, and overwrites the file if it exists.
+* fs.appendFile(): This method is used to append data to a file. It adds new data to the end of a file.
 * fs.readFile(): This method is used to read data from a file.
-* fs.rename(): This method is used to rename a file or move a file to a new location.
 * fs.open(): This method is used to open a file in a specific mode.
 
 ### String formatting
-"", '', and \`\` are used for strings in JavaScript, although, \`\` allows for better user formatting and allows ${variable} to write a variable into a string.
+"", '', and \`\` are used for strings in JavaScript, although, \`\` allows for better formatting and allows ${variable} to write a variable into a string.
 
 ### Other
-* console.log('string') is used to print values to the terminal
-* when creating Objects you use the constructor() function
+* console.log() is used to print to the terminal
+* when creating Objects you use the constructor() function for the constructor
 
 ## Data Structures and Libraries
-JavaScript has built-in data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
+JavaScript has built-in (primitive) data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
 
-There are also many third-party libraries and frameworks available for JavaScript, such as React, Angular, and jQuery. These libraries provide additional functionality and make it easier to develop complex web applications.
+There are also many libraries and frameworks available for JavaScript, such as Node Js, React, Angular, and jQuery. These libraries provide additional functionality and make it easier to develop complex web applications. I'm not going to go into frameworks as we only used Node Js.
 
 ### Number Data Type:
-Numbers are used to represent numerical values in JavaScript. They can be integers or floating-point values. Basic mathematical operations such as addition, subtraction, multiplication, and division can be performed on numbers.
+Numbers can be integers or floating-point values. Basic math operations can be performed on numbers.
 For Example:
 ```javascript
 let x = 5;
@@ -103,10 +102,12 @@ let y = 3.14;
 ```
 
 ### String Data Type:
-Strings are used to represent text in JavaScript. They are enclosed in single or double quotes. Various string manipulation functions and operators are available to work with strings.
+Strings are used to represent text in JavaScript. They are enclosed in single, double quotes, and back ticks. Various string manipulation functions and operators are available to work with strings.
 For Example:
 ```javascript
 let name = "John Smith";
+let name2 = 'John Smith';
+let name3 = \`John Smith\`;
 ```
 
 ### Boolean Data Type:
@@ -122,7 +123,7 @@ let isStudent = true;
 Boolean comparison using **==** and **===** are a it special in js. **==** is a loose equality, which does datatype conversion before comparison, allowing "0" == 0 or 0 == [] to be true. **===** does not to type conversion.
 
 ### Array Data Type:
-Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using an index. Various array manipulation functions and methods are available to work with arrays.
+Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using index. Various array manipulation functions and methods are available to work with arrays.
 For Example:
 ```javascript
 let numbers = [1, 2, 3, 4, 5];
@@ -174,7 +175,7 @@ Some Libraries I used in the JavaScript assignments are
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It also has a few features for functional programming.
 
 ### Asynchronous Programming
-Asynchronous programming is a programming technique that allows multiple tasks to run concurrently without waiting for each other to complete. This is done using asynchronous callbacks or promises. It is commonly used in web development to improve the performance of web applications.
+Asynchronous programming is a programming technique that allows multiple tasks to run simultaneously without waiting for each other to complete. This is done using asynchronous callbacks or promises. It is commonly used in web development to improve the performance of web applications.
 
 ### Object-Oriented Programming
 OOP is a programming paradigm that revolves around objects. Objects have properties and methods that define their behaviour. OOP allows you to create modular and reusable code, as well as encapsulate data and functionality.
