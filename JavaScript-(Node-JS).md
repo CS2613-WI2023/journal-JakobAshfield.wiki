@@ -1,3 +1,5 @@
+
+***
 ## Syntax and Semantics
 
 ![you may laugh now](https://programmercave0.github.io/assets/JS-Memes/jsmeme.jpg)
@@ -191,6 +193,8 @@ I enjoyed working with one of the worlds most popular languages, in the Node.js 
 ## References
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [W3Schools](https://www.w3schools.com/js/)
-[Axios](https://axios-http.com/docs/intro)
+[Axios](https://axios-http.com/docs/intro)> 1. 
 
 ![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
+
+***
