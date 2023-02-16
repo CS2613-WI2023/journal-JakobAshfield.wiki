@@ -216,7 +216,13 @@ I enjoyed working with one of the worlds most popular languages, in the Node.js 
 [Node Js](https://nodejs.org/api/readline.html)
 
 ### Programming paradigms
+[Mozilla](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
 
+[W3](https://www.w3schools.com/js/js_asynchronous.asp)
+
+[FreeCodeCamp](https://www.freecodecamp.org/news/how-javascript-implements-oop/#:~:text=a%20style%20of%20Object%2Doriented,is%20a%20prototype%2Dbased%20langauge.)
+
+[OpenSource.com](https://opensource.com/article/17/6/functional-javascript)
 
 ![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
 
