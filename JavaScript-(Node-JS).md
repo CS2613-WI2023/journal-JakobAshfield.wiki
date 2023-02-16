@@ -193,18 +193,27 @@ I enjoyed working with one of the worlds most popular languages, in the Node.js 
 ## References
 ### Intro/Under The Hood
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
 [W3Schools](https://www.w3schools.com/js/js_intro.asp)
 ### Syntax & Semantics
 [EloquentJS](https://eloquentjavascript.net)
+
 [W3Schools](https://www.w3schools.com/js/js_syntax.asp)
+
 [FreeCodeCamp](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference)
 ### Data Structures & Libraries
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+
 [W3Schools](https://www.w3schools.com/js/js_datatypes.asp)
+
 [JavaScript.info](https://javascript.info/types)
+
 [Node Js](https://nodejs.org/api/fs.html)
+
 [Axios](https://axios-http.com/docs/intro)
+
 [Node Js](https://nodejs.org/api/readline.html)
+
 
 ![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
 
