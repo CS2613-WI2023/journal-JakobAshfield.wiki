@@ -107,7 +107,7 @@ For Example:
 ```javascript
 let name = "John Smith";
 let name2 = 'John Smith';
-let name3 = \`John Smith\`;
+let name3 = `John Smith`;
 ```
 
 ### Boolean Data Type:
