@@ -1,4 +1,4 @@
-<font color="Purple">## Syntax and Semantics</font>
+## Syntax and Semantics
 
 ![you may laugh now](https://programmercave0.github.io/assets/JS-Memes/jsmeme.jpg)
 
