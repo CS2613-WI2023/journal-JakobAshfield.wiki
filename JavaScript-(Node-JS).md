@@ -1,5 +1,6 @@
 ## Intro
 JavaScript is a popular programming language that is widely used for creating dynamic and interactive websites. It is a scripting language that is executed by web browsers. JavaScript is a versatile language that can be used for a wide range of tasks. It is an essential skill for web developers and is a great language for beginners to learn due to its ease of use and flexibility.
+
 ![Intro image](https://www.iplocation.net/assets/images/blog/featured/javascript.jpg)
 
 ## Syntax and Semantics
