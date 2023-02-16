@@ -172,19 +172,16 @@ Some Libraries I used in the JavaScript assignments are
 * readline: The readline module provides an interface for reading data from the terminal one line at a time.
 
 ## Supported Paradigms
-JavaScript is a multi-paradigm language that supports object-oriented, functional, and imperative programming. It also has a few features for functional programming.
+JavaScript is a multi-paradigm language that supports object-oriented, functional, and ansynchronous (and more prob). It also has a few features for functional programming.
 
 ### Asynchronous Programming
 Asynchronous programming is a programming technique that allows multiple tasks to run simultaneously without waiting for each other to complete. This is done using asynchronous callbacks or promises. It is commonly used in web development to improve the performance of web applications.
 
 ### Object-Oriented Programming
-OOP is a programming paradigm that revolves around objects. Objects have properties and methods that define their behaviour. OOP allows you to create modular and reusable code, as well as encapsulate data and functionality.
+OOP is a programming paradigm that revolves around objects. Objects have properties and methods that define their behaviour. OOP allows you to create modular and reusable code.
 
 ### Functional Programming
-Functional programming is a programming paradigm that focuses on using functions to solve problems. It emphasizes immutability, pure functions, and higher-order functions. It is commonly used for data processing and analysis.
-
-### Imperative Programming
-Imperative Programming: Imperative programming is a programming paradigm that focuses on describing how a program should accomplish a task. It is based on giving the computer a set of commands to execute in order. It is commonly used for low-level programming, such as system programming and device drivers.
+Functional programming is a programming paradigm that focuses on using functions to solve problems. It emphasizes higher-order functions. It is commonly used for data processing and analysis.
 
 ## Under the Hood
 JavaScript is a scripting language, which means that the code is executed directly by the browser or a JavaScript engine.
@@ -217,6 +214,8 @@ I enjoyed working with one of the worlds most popular languages, in the Node.js 
 [Axios](https://axios-http.com/docs/intro)
 
 [Node Js](https://nodejs.org/api/readline.html)
+
+### Programming paradigms
 
 
 ![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
