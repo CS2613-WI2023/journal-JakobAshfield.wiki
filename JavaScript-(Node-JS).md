@@ -191,6 +191,8 @@ JavaScript interacts with other languages through HTTP requests.
 I enjoyed working with one of the worlds most popular languages, in the Node.js Framework. I got to try out a new programming paradigm with asynchronous programming. As well as one of the cooler things I've done in my programming career using the google translate API. It's nice to add a language to my stack, especially if I want to do web dev.
 
 ## References
+### Syntax & Semantics
+[EloquentJS](https://eloquentjavascript.net)
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
 [W3Schools](https://www.w3schools.com/js/)
