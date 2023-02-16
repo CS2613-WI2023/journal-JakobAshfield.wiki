@@ -142,7 +142,7 @@ state: "CA"
 ```
 
 ### Map Data Type:
-n JavaScript, the map data type is a collection of key-value pairs where each key can be of any type. It allows you to store and retrieve data based on the keys associated with it. One of the main advantages of using a map is that it provides fast access to its elements, as it uses a hash table internally for storing key-value pairs.
+JavaScript, the map data type is a collection of key-value pairs where each key can be of any type. It allows you to store and retrieve data based on the keys associated with it. One of the main advantages of using a map is that it provides fast access to its elements, as it uses a hash table internally for storing key-value pairs.
 
 Here's an example code snippet that demonstrates how to create a map and perform basic operations on it:
 
@@ -192,8 +192,10 @@ I enjoyed working with one of the worlds most popular languages, in the Node.js 
 
 ## References
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
 [W3Schools](https://www.w3schools.com/js/)
-[Axios](https://axios-http.com/docs/intro)> 1. 
+
+[Axios](https://axios-http.com/docs/intro)
 
 ![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
 
