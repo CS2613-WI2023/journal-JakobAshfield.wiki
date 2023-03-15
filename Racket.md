@@ -190,6 +190,16 @@ Racket provides a built-in list data type for working with lists. Lists can cont
 (append numbers names) ; '(1 2 3 4 5 "Alice" "Bob" "Charlie")
 ```
 
+###Libraries
+
+Racket Library
+The Racket library is a large collection of built-in functions and data types that are provided with the Racket programming language. The Racket library includes many useful functions for working with data types, as well as functions for interacting with the file system, network sockets, and more.
+The Racket library also includes many useful functions for working with data types, such as map, filter, and foldl. These functions can be used to perform common operations on lists, such as applying a function to each element, filtering elements based on a condition, and reducing a list to a single value.
+
+Slideshow Library
+The Slideshow library is a built-in library for creating slideshows in Racket. The Slideshow library provides a simple and flexible way to create slideshows that can include images, text, and code snippets.
+
+
 ## Supported Paradigms
 ### Imperative Programming
 In imperative programming, the focus is on describing the steps that the computer should take to solve a problem. Imperative programming languages typically use statements and loops to manipulate data and control program flow.
@@ -220,23 +230,31 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 
 ## References
 ### Racket Syntax and Semantics: 
-[]https://docs.racket-lang.org/reference/index.html
-https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html
+[Arithmetic](https://docs.racket-lang.org/reference/generic-numbers.html)
+[General](https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html)
+[Define](https://docs.racket-lang.org/guide/define.html)
+[Set!](https://docs.racket-lang.org/guide/set_.html)
 
 ### File I/O and String Formatting: 
-https://docs.racket-lang.org/reference/files.html
-https://docs.racket-lang.org/reference/strings.html 
+[File Ports](https://docs.racket-lang.org/reference/file-ports.html)
+[Strings](https://docs.racket-lang.org/reference/strings.html)
 
 ### Loops and Recursion
-https://docs.racket-lang.org/reference/Loops_and_Recursion.html
+[Loops](https://beautifulracket.com/explainer/loops.html)
+[Iteration](https://docs.racket-lang.org/guide/for.html)
+[Recursion](https://beautifulracket.com/explainer/recursion.html)
 
 ### Data Types and Libraries: 
-https://docs.racket-lang.org/guide/data-types.html
+[Built-In-DataTypes](https://docs.racket-lang.org/guide/datatypes.html)
+[Pairs and Lists](https://docs.racket-lang.org/reference/pairs.html)
+[Slideshow](https://docs.racket-lang.org/slideshow/)
+[#Lang](https://beautifulracket.com/explainer/lang-line.html)
 
-### Racket Libraries: 
-https://docs.racket-lang.org/guide/using-libraries.html
 
 ### Supported Paradigms: 
-https://docs.racket-lang.org/guide/paradigms.html
+[GitHub](https://github.com/topics/racket?l=haskell)
+[Wiki on multi-paradigm comparison](https://en.wikipedia.org/wiki/Comparison_of_multi-paradigm_programming_languages)
 
+### Under the Hood and some Intro
+[Blanked racket](https://en.wikipedia.org/wiki/Racket_(programming_language))
 ***
