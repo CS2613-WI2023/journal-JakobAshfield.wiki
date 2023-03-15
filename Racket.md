@@ -133,87 +133,62 @@ Recursion is a common technique used in functional programming to solve problems
 This code defines a function factorial that takes a number n as input and recursively calculates the factorial of n. The function returns 1 when n is 0, and otherwise multiplies n by the factorial of n - 1. The output of this code would be the value 120, which is the factorial of 5.
 
 ## Data Structures and Libraries
-JavaScript has built-in (primitive) data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
+### Number Data Types
+Racket provides several built-in data types for working with numbers, including integers, floats, and complex numbers. Here are some examples of how to use these data types in Racket:
 
-There are also many libraries and frameworks available for JavaScript, such as Node Js, React, Angular, and jQuery. These libraries provide additional functionality and make it easier to develop complex web applications. I'm not going to go into frameworks as we only used Node Js.
+```rkt
+(define a 42)         ; integer
+(define b 3.14)       ; float
+(define c 1+2i)       ; complex number
 
-### Number Data Type:
-Numbers can be integers or floating-point values. Basic math operations can be performed on numbers.
-For Example:
-```javascript
-let x = 5;
-let y = 3.14;
+(+ a 1)               ; 43
+(- b 0.14)            ; 3.0
+(* c 2)               ; 2+4i
+(/ a 3)               ; 14/3
 ```
+In Racket, integers are represented using the integer data type, floats are represented using the float data type, and complex numbers are represented using the complex data type. Basic arithmetic operations, such as addition (+), subtraction (-), multiplication (*), and division (/), can be performed on these data types using the standard mathematical operators.
 
-### String Data Type:
-Strings are used to represent text in JavaScript. They are enclosed in single, double quotes, and back ticks. Various string manipulation functions and operators are available to work with strings.
-For Example:
-```javascript
-let name = "John Smith";
-let name2 = 'John Smith';
-let name3 = `John Smith`;
+### String Data Types
+Racket provides a built-in string data type for working with strings. Here are some examples of how to use the string data type in Racket:
+
+```rkt
+(define name "Alice") ; string
+(define greeting (string-append "Hello, " name)) ; string
+
+(string-length name)  ; 5
+(string-ref name 1)   ; #\l
+(string-append "Hi, " name "!") ; "Hi, Alice!"
 ```
+In Racket, strings are represented using the string data type. The string-length function returns the length of a string, and the string-ref function returns the character at a given position in the string. The string-append function can be used to concatenate two or more strings together.
 
-### Boolean Data Type:
-Booleans are used to represent true/false values in JavaScript. They are often used in conditional statements to control the flow of a program.
-For Example:
-```javascript
-let isStudent = true;
+### Boolean Data Types and Comparison Operators
+Racket provides a built-in boolean data type for working with boolean values. Boolean values can have one of two possible values: #t (true) or #f (false). Racket also provides several comparison operators for comparing values, including =, <, >, <=, and >=. Here are some examples of how to use boolean data types and comparison operators in Racket:
+
+```rkt
+(define a 5)
+(define b 7)
+
+(< a b)      ; #t
+(> a b)      ; #f
+(= a 5)      ; #t
+(<= a b)     ; #t
+(>= b 10)    ; #f
 ```
+In Racket, comparison operators return a boolean value indicating whether the comparison is true or false.
 
-### Boolean comparison
-![laugh now!](https://www.freecodecamp.org/news/content/images/2019/07/panel-1-1.png)
+### List Data Types
+Racket provides a built-in list data type for working with lists. Lists can contain any combination of data types, including other lists. Here are some examples of how to use lists in Racket:
 
-Boolean comparison using **==** and **===** are a it special in js. **==** is a loose equality, which does datatype conversion before comparison, allowing "0" == 0 or 0 == [] to be true. **===** does not to type conversion.
+```rkt
+(define numbers (list 1 2 3 4 5))   ; list of integers
+(define names (list "Alice" "Bob" "Charlie"))   ; list of strings
 
-### Array Data Type:
-Arrays are used to store collections of data in JavaScript. They can contain values of any data type and can be accessed using index. Various array manipulation functions and methods are available to work with arrays.
-For Example:
-```javascript
-let numbers = [1, 2, 3, 4, 5];
+(car numbers)          ; 1
+(cdr numbers)          ; '(2 3 4 5)
+(cons 0 numbers)       ; '(0 1 2 3 4 5)
+(length names)         ; 3
+(append numbers names) ; '(1 2 3 4 5 "Alice" "Bob" "Charlie")
 ```
-
-### Object Data Type:
-Objects are used to represent complex data structures in JavaScript, Similar to Java and Python OOP. They consist of key-value pairs and can contain other objects, arrays, and functions. Objects are commonly used to represent real-world entities such as people, products, and events.
-Classes in javascript are are templates for objects.
-For Example:
-```javascript
-let person = {
-name: "John Smith",
-age: 30,
-address: {
-street: "123 Main St",
-city: "Anytown",
-state: "CA"
-}
-};
-```
-
-### Map Data Type:
-JavaScript, the map data type is a collection of key-value pairs where each key can be of any type. It allows you to store and retrieve data based on the keys associated with it. One of the main advantages of using a map is that it provides fast access to its elements, as it uses a hash table internally for storing key-value pairs.
-
-Here's an example code snippet that demonstrates how to create a map and perform basic operations on it:
-
-```javascript
-// Creating a new Map object
-let myMap = new Map();
-
-// Adding key-value pairs to the map
-myMap.set('name', 'John');
-
-//iterating to print
-for (let [key, value] of myMap) {
-  console.log(key + ' = ' + value);
-}
-```
-
-### Libraries
-Some Libraries I used in the JavaScript assignments are 
-* fs: fs library was used for file handling in JS, as described earlier in the journal
-* Axios: Axios is a promise-based HTTP for node.js and the browser. Primarily used for:
-  * Make XMLHttpRequests from the browser
-  * Make [http](http://nodejs.org/api/http.html) requests from node.js
-* readline: The readline module provides an interface for reading data from the terminal one line at a time.
 
 ## Supported Paradigms
 JavaScript is a multi-paradigm language that supports object-oriented, functional, and ansynchronous (and more prob). It also has a few features for functional programming.
