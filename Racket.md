@@ -100,7 +100,7 @@ To write to a file, you can use the write or display functions along with the op
 ```
 This code opens a file named output.txt and writes the string "Hello, world!" to the file. The newline function is used to add a new line after the string, and the close-output-port function is used to close the file.
 
-String Formatting
+### String Formatting
 In Racket, you can format strings using the format function. The format function uses a format string that contains placeholders for values to be substituted into the string. Here's an example of how to use the format function in Racket:
 
 ```rkt
@@ -111,7 +111,7 @@ In Racket, you can format strings using the format function. The format function
 ```
 This code defines a variable name with the value "Alice" and a variable age with the value 30. The format function is used to format a string that includes the values of these variables using placeholders ~a. The output of this code would be the string "My name is Alice and I am 30 years old."
 
-Loops and Recursion
+### Loops and Recursion
 Racket provides several ways to implement loops and recursion. The for loop can be used to iterate over a range of values, like this:
 
 ```rkt
