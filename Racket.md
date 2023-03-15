@@ -73,18 +73,64 @@ Here are some examples of how these keywords are used:
 ```
 
 ### File I/O
-File I/O uses a module called fs for file handling. Methods
-* fs.writeFile(): This method is used to write data to a file. It creates a new file if it does not exist, and overwrites the file if it exists.
-* fs.appendFile(): This method is used to append data to a file. It adds new data to the end of a file.
-* fs.readFile(): This method is used to read data from a file.
-* fs.open(): This method is used to open a file in a specific mode.
+In Racket, the open-input-file and open-output-file functions can be used to read from and write to files, respectively. Here's an example of how to read a file in Racket:
 
-### String formatting
-"", '', and \`\` are used for strings in JavaScript, although, \`\` allows for better formatting and allows ${variable} to write a variable into a string.
+```rkt
+(define input-file (open-input-file "input.txt"))
 
-### Other
-* console.log() is used to print to the terminal
-* when creating Objects you use the constructor() function for the constructor
+(let loop ()
+  (let ((line (read-line input-file)))
+    (if (eof-object? line)
+        (close-input-port input-file)
+        (begin
+          (display line)
+          (newline)
+          (loop)))))
+```
+This code opens a file named input.txt and reads the contents line by line. The loop function is defined using a let expression to recursively read each line until the end of the file is reached.
+
+To write to a file, you can use the write or display functions along with the open-output-file function. Here's an example of how to write to a file in Racket:
+
+```rkt
+(define output-file (open-output-file "output.txt"))
+
+(write "Hello, world!" output-file)
+(newline output-file)
+(close-output-port output-file)
+```
+This code opens a file named output.txt and writes the string "Hello, world!" to the file. The newline function is used to add a new line after the string, and the close-output-port function is used to close the file.
+
+String Formatting
+In Racket, you can format strings using the format function. The format function uses a format string that contains placeholders for values to be substituted into the string. Here's an example of how to use the format function in Racket:
+
+```rkt
+(define name "Alice")
+(define age 30)
+
+(format "My name is ~a and I am ~a years old." name age)
+```
+This code defines a variable name with the value "Alice" and a variable age with the value 30. The format function is used to format a string that includes the values of these variables using placeholders ~a. The output of this code would be the string "My name is Alice and I am 30 years old."
+
+Loops and Recursion
+Racket provides several ways to implement loops and recursion. The for loop can be used to iterate over a range of values, like this:
+
+```rkt
+(for ([i (in-range 10)])
+  (displayln i))
+```
+This code uses the for loop to iterate over the range of values from 0 to 9 and print each value to the console using the displayln function.
+
+Recursion is a common technique used in functional programming to solve problems by breaking them down into smaller sub-problems. Here's an example of a recursive function in Racket that calculates the factorial of a number:
+
+```rkt
+(define (factorial n)
+  (if (= n 0)
+      1
+      (* n (factorial (- n 1)))))
+
+(factorial 5) ; Returns 120
+```
+This code defines a function factorial that takes a number n as input and recursively calculates the factorial of n. The function returns 1 when n is 0, and otherwise multiplies n by the factorial of n - 1. The output of this code would be the value 120, which is the factorial of 5.
 
 ## Data Structures and Libraries
 JavaScript has built-in (primitive) data types such as numbers, strings, booleans, arrays, and objects. It also has a standard library that provides various methods for manipulating these types. For example, the Array object has methods for sorting, filtering, and mapping.
