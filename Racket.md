@@ -191,58 +191,44 @@ Racket provides a built-in list data type for working with lists. Lists can cont
 ```
 
 ## Supported Paradigms
-JavaScript is a multi-paradigm language that supports object-oriented, functional, and ansynchronous (and more prob). It also has a few features for functional programming.
+### Imperative Programming
+In imperative programming, the focus is on describing the steps that the computer should take to solve a problem. Imperative programming languages typically use statements and loops to manipulate data and control program flow.
+Racket supports imperative programming through its support for mutable data types and assignment operations, such as set!.
 
-### Asynchronous Programming
-Asynchronous programming is a programming technique that allows multiple tasks to run simultaneously without waiting for each other to complete. This is done using asynchronous callbacks or promises. It is commonly used in web development to improve the performance of web applications.
-
-### Object-Oriented Programming
-OOP is a programming paradigm that revolves around objects. Objects have properties and methods that define their behaviour. OOP allows you to create modular and reusable code.
 
 ### Functional Programming
-Functional programming is a programming paradigm that focuses on using functions to solve problems. It emphasizes higher-order functions. It is commonly used for data processing and analysis.
+In functional programming, the focus is on functions and their relationships to data. Functional programming languages typically treat functions as first-class citizens, which means that functions can be passed as arguments to other functions and returned as values.
+Racket supports functional programming through its support for higher-order functions, lambda expressions, and closures. 
+
+
+Object-Oriented Programming
+In object-oriented programming, the focus is on objects and their interactions. Object-oriented programming languages typically use classes to define objects and methods to describe the behaviours of those objects.
+Racket supports object-oriented programming through its support for classes, objects, and inheritance.
+
+
 
 ## Under the Hood
-JavaScript is a scripting language, which means that the code is executed directly by the browser or a JavaScript engine.
-JavaScript automatically allocates memory when objects are created and frees it when they are assumed to not used anymore (garbage collection). From my understanding only objects I create are stored in memory and can be accessed, but that is the extent of it.
-JavaScript interacts with other languages through HTTP requests.
+Racket is a programming language that can be compiled or interpreted. The Racket interpreter reads Racket source code, evaluates it, and executes the resulting instructions. Racket supports garbage collection, which means that it automatically manages the memory used by programs by deallocating objects that are no longer used.
+
+In Racket, all data is stored as objects. Racket automatically allocates memory for these objects and frees it when it is no longer needed. Racket uses a mark-and-sweep garbage collection algorithm to reclaim memory that is no longer needed.
+
+Racket supports interaction with other languages through various means, including foreign function interfaces (FFIs) and network protocols. Racket has built-in support for a variety of network protocols, such as TCP/IP and HTTP, and can also use FFIs to interface with other languages and systems.
+
 
 ## Summary/Thoughts
-I enjoyed working with one of the worlds most popular languages, in the Node.js Framework. I got to try out a new programming paradigm with asynchronous programming. As well as one of the cooler things I've done in my programming career using the google translate API. It's nice to add a language to my stack, especially if I want to do web dev.
+Racket was certainly different. I do not enjoy programming with racket. I don't like the syntax or all of the brackets. It is frustrating and time consuming to debug, and the DrRacket IDE is very displeasing. Although, I like slideshow because of the shapes.
 
 ## References
-### Intro/Under The Hood
-[Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-
-[W3Schools](https://www.w3schools.com/js/js_intro.asp)
-### Syntax & Semantics
-[EloquentJS](https://eloquentjavascript.net)
-
-[W3Schools](https://www.w3schools.com/js/js_syntax.asp)
-
-[FreeCodeCamp](https://www.freecodecamp.org/news/var-let-and-const-whats-the-difference)
-### Data Structures & Libraries
-[Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
-
-[W3Schools](https://www.w3schools.com/js/js_datatypes.asp)
-
-[JavaScript.info](https://javascript.info/types)
-
-[Node Js](https://nodejs.org/api/fs.html)
-
-[Axios](https://axios-http.com/docs/intro)
-
-[Node Js](https://nodejs.org/api/readline.html)
-
-### Programming paradigms
-[Mozilla](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Introducing)
-
-[W3](https://www.w3schools.com/js/js_asynchronous.asp)
-
-[FreeCodeCamp](https://www.freecodecamp.org/news/how-javascript-implements-oop/#:~:text=a%20style%20of%20Object%2Doriented,is%20a%20prototype%2Dbased%20langauge.)
-
-[OpenSource.com](https://opensource.com/article/17/6/functional-javascript)
-
-![LAUGH!!!](https://devs.lol/uploads/2022/06/meme-dev-humor-you-cant-learn-javascript-in-30-days-295.jpg)
+### Racket Syntax and Semantics: 
+The official Racket documentation provides a comprehensive guide to the language syntax and semantics, which can be found here: https://docs.racket-lang.org/reference/index.html
+### File I/O and String Formatting: 
+The Racket documentation provides a detailed guide to file I/O and string formatting, which can be found here: https://docs.racket-lang.org/reference/files.html and here: https://docs.racket-lang.org/reference/strings.html and https://docs.racket-lang.org/reference/files.html 
+Loops and Recursion: The Racket documentation provides a guide to loops and recursion, which can be found here: https://docs.racket-lang.org/reference/Loops_and_Recursion.html
+### Data Types and Libraries: 
+The Racket documentation provides a guide to the data types and libraries available in Racket, which can be found here: https://docs.racket-lang.org/guide/data-types.html
+### Racket Libraries: 
+The Racket documentation provides a guide to the built-in and third-party libraries available in Racket, which can be found here: https://docs.racket-lang.org/guide/using-libraries.html
+### Supported Paradigms: 
+The Racket documentation provides a guide to the programming paradigms supported by Racket, which can be found here: https://docs.racket-lang.org/guide/paradigms.html
 
 ***
