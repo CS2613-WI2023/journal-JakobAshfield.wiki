@@ -220,7 +220,7 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 
 ## References
 ### Racket Syntax and Semantics: 
-https://docs.racket-lang.org/reference/index.html
+[]https://docs.racket-lang.org/reference/index.html
 https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html
 
 ### File I/O and String Formatting: 
