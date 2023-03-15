@@ -221,13 +221,17 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 ## References
 ### Racket Syntax and Semantics: 
 The official Racket documentation provides a comprehensive guide to the language syntax and semantics, which can be found here: https://docs.racket-lang.org/reference/index.html
+
 ### File I/O and String Formatting: 
-The Racket documentation provides a detailed guide to file I/O and string formatting, which can be found here: https://docs.racket-lang.org/reference/files.html and here: https://docs.racket-lang.org/reference/strings.html and https://docs.racket-lang.org/reference/files.html 
+The Racket documentation provides a detailed guide to file I/O and string formatting, which can be found here: https://docs.racket-lang.org/reference/files.html and here: https://docs.racket-lang.org/reference/strings.html 
 Loops and Recursion: The Racket documentation provides a guide to loops and recursion, which can be found here: https://docs.racket-lang.org/reference/Loops_and_Recursion.html
+
 ### Data Types and Libraries: 
 The Racket documentation provides a guide to the data types and libraries available in Racket, which can be found here: https://docs.racket-lang.org/guide/data-types.html
+
 ### Racket Libraries: 
 The Racket documentation provides a guide to the built-in and third-party libraries available in Racket, which can be found here: https://docs.racket-lang.org/guide/using-libraries.html
+
 ### Supported Paradigms: 
 The Racket documentation provides a guide to the programming paradigms supported by Racket, which can be found here: https://docs.racket-lang.org/guide/paradigms.html
 
