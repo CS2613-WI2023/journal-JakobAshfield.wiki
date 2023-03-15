@@ -1,78 +1,76 @@
 ## Intro
-JavaScript is a popular programming language that is used for creating dynamic and interactive websites. It is a scripting language that is executed by web browsers. JavaScript is a versatile language that can be used for a wide range of tasks. It is an essential skill for web developers and is a great language for beginners to learn due to its ease of use and flexibility.
+Racket is dynamically typed programming language. This makes Racket a versatile language, but also increases the risk of bugs and errors. Some developers find its syntax to be convoluted and unintuitive. Racket is a dialect of the Lisp programming language, which means that it relies heavily on parentheses and can be difficult for newcomers to learn while also making code unreadable to those who are not familiar. Despite its challenges, Racket is a powerful language that can be used for a wide range of tasks, from web development to scientific computing.
 
 ![Intro image](https://racket-lang.org/logo-and-text-1-2.png)
 
 ## Syntax and Semantics
 
-![you may laugh now]()
-
-JavaScript has many similar syntax rules to Java. It is widely used for developing web applications and is the primary scripting language for web browsers. It has syntax with curly braces and semicolons to terminate statements. It supports variables, operators, functions, and objects.
+Racket is a functional programming language that has a clear and consistent syntax and semantics.
 
 ### Operators
-Operators are symbols or keywords that perform certain operations on values.
+In Racket, an operator is a symbol that represents a built-in function or a user-defined function. Some common operators in Racket include +, -, *, /, eq?, equal?, eqv?, and not. Operators can be used to perform arithmetic operations, comparisons, and logical operations.
 
 #### Arithmetic Operators
-Arithmetic operators are used to perform basic math operations on numeric values. Some common arithmetic operators in JavaScript are:
+Racket supports the basic arithmetic operators such as +, -, *, and /. These operators work as expected with numbers in Racket.
 
-Addition: +
-Subtraction: -
-Multiplication: *
-Division: /
-Modulus: %
-For example:
-```javascript
-let x = 5;
-let y = 2;
-
-console.log(x + y); // Output: 7
-console.log(x - y); // Output: 3
-console.log(x * y); // Output: 10
-console.log(x / y); // Output: 2.5
-console.log(x % y); // Output: 1
+```rkt
+(+ 1 2 3) ; Returns 6
+(- 5 3)   ; Returns 2
+(* 2 3)   ; Returns 6
+(/ 10 2)  ; Returns 5
 ```
-Assignment Operators
-Assignment operators are used to assign values to variables. Some assignment operators in JavaScript are:
+#### Assignment Operators
+In Racket, the define keyword is used to assign values to variables. For example:
 
-Assignment: =
-Addition assignment: +=
-Subtraction assignment: -=
-Multiplication assignment: *=
-Division assignment: /=
-For example:
-
-```javascript
-let x = 5;
-x += 2; // Same as x = x + 2
-
-console.log(x); // Output: 7
+```rkt
+(define x 10)
 ```
-Logical Operators
-Logical operators are used to perform logical operations on values. Some logical operators in JavaScript are:
+The set! keyword is used to change the value of an existing variable. For example:
 
-AND: &&
-OR: ||
-NOT: !
-For example:
-
-```javascript
-let x = 5;
-let y = 2;
-
-console.log(x > 3 && y < 5); // Output: true
-console.log(x < 3 || y > 5); // Output: false
-console.log(!(x > 3)); // Output: false
+```rkt
+(set! x 20)
 ```
-
 ### Keywords
+In addition to the define and set! keywords, Racket has several other keywords that are used to control program flow and perform other tasks. Some of the most common keywords in Racket include:
 
-const, var, and let are keywords used in JavaScript to declare variables. They differ in their scope and mutability.
+if: used to execute code based on a condition
+cond: used to evaluate multiple conditions
+and and or: used for logical operations
+lambda: used to define anonymous functions
+Here are some examples of how these keywords are used:
 
-var: It's generally recommended to use let or const instead of var.
+```rkt
+; Example using 'if'
+(define (is-positive x)
+  (if (> x 0)
+      #t
+      #f))
 
-let: let allows for block scope, which means that a variable declared with let inside a block is only accessible inside that block. This can help prevent unintended variable reuse or modification. Additionally, let does not allow for redeclaration within the same scope, which can help catch errors early.
+(is-positive 10) ; Returns #t
+(is-positive -5) ; Returns #f
 
-const: const is similar to let in that it allows for block scope and does not allow for redeclaration within the same scope. However, const also has the added feature of being a constant - once a value is assigned to a variable declared with const, it cannot be reassigned. This can be useful for values that should never change.
+; Example using 'cond'
+(define (get-grade percentage)
+  (cond ((>= percentage 90) "A")
+        ((>= percentage 80) "B")
+        ((>= percentage 70) "C")
+        ((>= percentage 60) "D")
+        (else "F")))
+
+(get-grade 85) ; Returns "B"
+
+; Example using 'and' and 'or'
+(define (is-even-and-positive x)
+  (and (> x 0) (even? x)))
+
+(is-even-and-positive 4)  ; Returns #t
+(is-even-and-positive -4) ; Returns #f
+
+; Example using 'lambda'
+(define add-two (lambda (x) (+ x 2)))
+
+(add-two 3) ; Returns 5
+```
 
 ### File I/O
 File I/O uses a module called fs for file handling. Methods
