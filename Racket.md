@@ -1,5 +1,5 @@
 ## Intro
-Racket is dynamic programming language. This makes Racket a versatile language, but also increases the risk and frequency of bugs and errors. Especially to those who are new to Racket. Some developers (me) find its syntax to be torturous and unintuitive. Racket is a dialect of the Lisp programming language, which means that it relies heavily on parentheses and is difficult for newcomers to learn. All the while making code unreadable to those who are not familiar with its syntax. Despite its challenges, Racket is a powerful language that can be used for a wide range of tasks, from web development to scientific computing.
+Racket is dynamic programming language. This makes Racket a versatile language, but also increases the risk and frequency of bugs and errors. Especially to those who are new to Racket (me). Some developers (me) find its syntax to be torturous and unintuitive. Racket is a dialect of the Lisp programming language, which means that it relies heavily on brackets (parentheses) (double textual pun-intended) and is difficult for newcomers to learn. All the while making code unreadable to those who are not familiar with its syntax. Despite its challenges, Racket is a powerful language that can be used for a wide range of tasks, from web development to scientific computing.
 
 ![Intro image](https://racket-lang.org/logo-and-text-1-2.png)
 
@@ -26,10 +26,10 @@ In Racket, the define keyword is used to assign values to variables. For example
 The set! keyword is used to change the value of an existing variable. For example:
 
 ```rkt
-(set! x 20)
+(set! x 20);x is now 20 (was 10)
 ```
 ### Keywords
-In addition to the define and set! keywords, Racket has several other keywords that are used to control program flow and perform other tasks. Some of the most common keywords in Racket include:
+In addition to the define and set! keywords, Racket has several other keywords that are used to control program flow. Some common keywords in Racket include:
 
 if: used to execute code based on a condition
 cond: used to evaluate multiple conditions
@@ -93,12 +93,12 @@ To write to a file, you can use the write or display functions along with the op
 In Racket, you can format strings using the format function. The format function uses a format string that contains placeholders for values to be substituted into the string. Here's an example of how to use the format function in Racket:
 
 ```rkt
-(define name "Alice")
-(define age 30)
+(define name "Jakob")
+(define age 19)
 
 (format "My name is ~a and I am ~a years old." name age)
 ```
-This code defines a variable name with the value "Alice" and a variable age with the value 30. The format function is used to format a string that includes the values of these variables using placeholders ~a. The output of this code would be the string "My name is Alice and I am 30 years old." This has some similarities to .format in python.
+This code defines a variable name with the value "Jakob" and a variable age with the value 19. The output of this code would be the string "My name is Jakob and I am 19 years old." This has some similarities to .format in python.
 
 ### Loops and Recursion
 Racket provides several ways to implement loops and recursion. The for loop can be used to iterate over a range of values, like this:
@@ -115,7 +115,7 @@ example of a recursive function in Racket that calculates the factorial of a num
 (define (factorial n)
   (if (= n 0)
       1
-      (* n (factorial (sub1 n)))))
+      (* n (factorial (sub1 n)))));sub1 is equivalent to n--
 
 (factorial 5) ; Returns 120
 ```
@@ -135,18 +135,18 @@ Racket provides several built-in data types for working with numbers, including 
 (* c 2)               ; 2+4i
 (/ a 3)               ; 14/3
 ```
-In Racket, basic arithmetic operations, such as addition (+), subtraction (-), multiplication (*), and division (/), can be performed on these data types using the standard mathematical operators.
+In Racket, basic arithmetic operations, such as addition (+), subtraction (-), multiplication (*), and division (/), can be performed on these numeric data types using the operators.
 
 ### String Data Types
 Racket provides a built-in string data type for working with strings. Here are some examples of how to use the string data type in Racket:
 
 ```rkt
-(define name "Alice") ; string
+(define name "Jakob") ; string
 (define greeting (string-append "Hello, " name)) ; string
 
 (string-length name)  ; 5
 (string-ref name 1)   ; #\l (second character place)
-(string-append "Hi, " name "!") ; "Hi, Alice!"
+(string-append "Hi, " name "!") ; "Hi, Jakob!"
 ```
 In Racket, strings are represented using the string data type. The string-length function returns the length of a string, and the string-ref function returns the character at a given position in the string (indexing from 0). The string-append function can be used to concatenate two or more strings together.
 
