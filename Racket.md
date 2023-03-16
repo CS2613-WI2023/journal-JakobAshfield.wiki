@@ -217,28 +217,38 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 ## References
 ### Racket Syntax and Semantics: 
 [Arithmetic](https://docs.racket-lang.org/reference/generic-numbers.html)
+
 [General](https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html)
+
 [Define](https://docs.racket-lang.org/guide/define.html)
+
 [Set!](https://docs.racket-lang.org/guide/set_.html)
 
 ### File I/O and String Formatting: 
 [File Ports](https://docs.racket-lang.org/reference/file-ports.html)
+
 [Strings](https://docs.racket-lang.org/reference/strings.html)
 
 ### Loops and Recursion
 [Loops](https://beautifulracket.com/explainer/loops.html)
+
 [Iteration](https://docs.racket-lang.org/guide/for.html)
+
 [Recursion](https://beautifulracket.com/explainer/recursion.html)
 
 ### Data Types and Libraries: 
 [Built-In-DataTypes](https://docs.racket-lang.org/guide/datatypes.html)
+
 [Pairs and Lists](https://docs.racket-lang.org/reference/pairs.html)
+
 [Slideshow](https://docs.racket-lang.org/slideshow/)
+
 [#Lang](https://beautifulracket.com/explainer/lang-line.html)
 
 
 ### Supported Paradigms: 
 [GitHub](https://github.com/topics/racket?l=haskell)
+
 [Wiki on multi-paradigm comparison](https://en.wikipedia.org/wiki/Comparison_of_multi-paradigm_programming_languages)
 
 ### Under the Hood and some Intro
