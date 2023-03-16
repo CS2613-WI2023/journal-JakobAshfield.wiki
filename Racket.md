@@ -212,6 +212,8 @@ Racket is a programming language that can be compiled or interpreted. The Racket
 In Racket, all data is stored as objects. Racket automatically allocates memory for these objects and frees it when it is no longer needed. Racket uses a mark-and-sweep garbage collection algorithm to reclaim memory that is no longer needed.
 
 ## Summary/Thoughts
+![Image](https://i.redd.it/ah6uta6n6h141.jpg) pretend it says CS2613
+
 Racket was certainly different. I do not enjoy programming with racket. I don't like the syntax or all of the brackets. It is frustrating and time consuming to debug, and the DrRacket IDE is very displeasing. Although, I like slideshow because of the shapes.
 
 ## References
