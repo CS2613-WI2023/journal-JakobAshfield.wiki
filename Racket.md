@@ -180,7 +180,7 @@ Lists can contain any combination of data types, including other lists. Here are
 ```
 Car returns the first element of a list, cdr returns the rest of the list, Cons combine two things into a list or pair, length gets list length, append adds two lists.
 
-###Libraries
+### Libraries
 
 Racket Library
 The Racket library is a large collection of built-in functions and data types that are provided with the Racket programming language. Such as map, filter, and foldl. These functions can be used to perform operations on lists, such as applying a function to each element (map), filtering elements based on a condition (filter), and reducing a list to a single value (ex: summing the digits). The Racket library includes many useful functions for working with data types, as well as functions for interacting with the file system.
