@@ -245,4 +245,4 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 [Blanked racket](https://en.wikipedia.org/wiki/Racket_(programming_language))
 ***
 
-![End image](https://pin.it/5DIS3ei)
+![End image](https://i.pinimg.com/736x/b0/0d/6d/b00d6dc71445ff75f4b57d8328bd9bd4.jpg)
