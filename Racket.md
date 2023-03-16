@@ -246,3 +246,5 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 ***
 
 ![End image](https://i.pinimg.com/736x/b0/0d/6d/b00d6dc71445ff75f4b57d8328bd9bd4.jpg)
+
+(I don't like the racket documentation. Although beautiful racket is bearable)
