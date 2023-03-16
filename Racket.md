@@ -244,3 +244,5 @@ Racket was certainly different. I do not enjoy programming with racket. I don't 
 ### Under the Hood and some Intro
 [Blanked racket](https://en.wikipedia.org/wiki/Racket_(programming_language))
 ***
+
+![End image](https://www.pinterest.ca/pin/820077413381091335/)
