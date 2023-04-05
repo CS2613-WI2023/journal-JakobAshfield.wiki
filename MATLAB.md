@@ -23,7 +23,7 @@ Multiplication: *
 
 Division: /
 
-Exponentiation: ^
+Exponential: ^
 
 For example:
 
