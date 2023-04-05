@@ -120,6 +120,7 @@ disp(['My name is ', name, ' and I am ', num2str(age), ' years old.']); % Output
 ```
 
 ## Data Structures and Libraries
+![image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS__HgiRL7aPSHDOfNnJbTbdB8hvFqnaxLm4Q&usqp=CAU)
 MATLAB provides a variety of data structures for storing and manipulating data. These include matrices, arrays, and tables. It also comes with built-in libraries and functions for performing mathematical operations, plotting data, and working with different file formats.
 
 ### Matrix Data Type:
