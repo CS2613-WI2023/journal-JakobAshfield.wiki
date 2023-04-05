@@ -43,7 +43,7 @@ Multiplication assignment: *=
 Division assignment: /=
 For example:
 
-```m
+```MATLAB
 x = 5;
 x += 2; % Same as x = x + 2
 
@@ -58,7 +58,7 @@ OR: |
 NOT: ~
 For example:
 
-```m
+```MATLAB
 x = 5;
 y = 2;
 
@@ -86,14 +86,11 @@ fprintf(): This function is used to write data to a file.
 fread(): This function is used to read data from a file.
 String Formatting
 MATLAB supports string arrays and string manipulation. Strings can be concatenated using + and can be indexed using parentheses. Here's an example:
+disp(): prints/outputs strings
 
-matlab
-Copy code
+```MATLAB
 name = 'John';
 age = 25;
 
 disp(['My name is ', name, ' and I am ', num2str(age), ' years old.']); % Output: My name is John and I am 25 years old.
-Other
-disp() is used to print to the console.
-Functions in MATLAB can take any number of inputs and outputs.
-To create an array of evenly spaced values, use the linspace function.
+```
