@@ -106,6 +106,16 @@ fprintf(): This function is used to write data to a file.
 
 fread(): This function is used to read data from a file.
 
+There are a ton, but the one I used the most was, readMatrix
+
+readmatrix(): This function reads a matrix from a file and returns as a numeric array. Supports, excel, csv, delimited text.
+
+For Example:
+
+```MATLAB
+matrix = readmatrix('mydata.csv');
+```
+
 ### String Formatting
 
 MATLAB supports string arrays and string manipulation. Strings can be concatenated using + and can be indexed using parentheses. Here's an example:
