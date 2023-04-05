@@ -1,7 +1,7 @@
 ## Intro
 MATLAB is a programming language that is widely used in science, engineering, and finance. It is a powerful tool for data analysis, visualization, and algorithm development. MATLAB stands for Matrix Laboratory and was originally designed for numerical computing. It is pretty easy to use and learn (almost as easy as python IMO)
 
-[Enter image here](link)
+![ML logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcYjT0u3UeC9JcOE1K56xVeIDc5w9h6F13ow&usqp=CAU)
 
 ## Syntax and Semantics
 
