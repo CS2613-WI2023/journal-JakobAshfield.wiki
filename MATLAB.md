@@ -12,7 +12,7 @@ MATLAB has a syntax that is optimized for matrix operations and numerical comput
 ### Operators
 MATLAB supports a variety of operators.
 
-#### Arithmetic Operator
+#### Arithmetic Operators
 Arithmetic operators in MATLAB perform basic mathematical operations on numeric values. Some common arithmetic operators in MATLAB are:
 
 Addition: +
