@@ -147,3 +147,9 @@ MATLAB is an interpreted language, which means that the code is executed by the 
 
 ## Summary/Thoughts
 I enjoyed the MATLAB section, the assignments were enjoyable and cool to learn and implement new concepts and algorithms (like kNN). Although I sold on the test and did each speed from the origin and not the previous point, the whole unit was pretty good. Data interpretation can be fun.
+
+## References
+### Intro/Under the Hood
+### S & S
+### Data Structures and libs
+### Paradigms
