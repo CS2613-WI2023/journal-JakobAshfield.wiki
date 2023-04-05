@@ -22,7 +22,7 @@ Division: /
 Exponentiation: ^
 For example:
 
-```matlab
+```MATLAB
 x = 5;
 y = 2;
 
