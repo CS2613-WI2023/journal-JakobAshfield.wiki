@@ -129,3 +129,21 @@ MATLAB Plotting Library: Provides functions for creating 2D and 3D plots, histog
 MATLAB File Input/Output Library: Provides functions for working with different file formats such as CSV, Excel, and MAT files.
 
 Overall, MATLAB provides a wide range of data structures and libraries that make it a powerful tool for scientific computing, data analysis, and visualization.
+
+## Supported Paradigms
+MATLAB is a high-level programming language that is designed specifically for numerical computing. It is widely used in scientific research, engineering, and finance. MATLAB supports a variety of programming paradigms, including procedural, object-oriented, and functional programming.
+
+### Procedural Programming
+Procedural programming is a programming paradigm that involves writing a sequence of instructions for the computer to follow. It is a straightforward way of solving problems and is commonly used for small programs or scripts. MATLAB supports procedural programming and provides many built-in functions for performing mathematical operations.
+
+### Object-Oriented Programming
+Object-oriented programming is a programming paradigm that revolves around objects. Objects have properties and methods that define their behavior. MATLAB supports object-oriented programming, allowing you to create classes and objects that can be reused across multiple projects.
+
+### Functional Programming
+Functional programming is a programming paradigm that focuses on using functions to solve problems. It emphasizes higher-order functions and recursion. MATLAB provides many built-in functions for performing numerical computations, and also supports functional programming constructs like anonymous functions and function handles.
+
+## Under the Hood
+MATLAB is an interpreted language, which means that the code is executed by the MATLAB interpreter rather than being compiled into machine code. MATLAB uses a just-in-time (JIT) compiler to improve performance by compiling frequently used code. MATLAB automatically manages memory allocation and deallocation, and also provides tools for memory profiling and optimization.
+
+## Summary/Thoughts
+I enjoyed the MATLAB section, the assignments were enjoyable and cool to learn and implement new concepts and algorithms (like kNN). Although I sold on the test and did each speed from the origin and not the previous point, the whole unit was pretty good. Data interpretation can be fun.
