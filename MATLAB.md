@@ -1,5 +1,5 @@
 ## Intro
-MATLAB is commonly used in science, engineering, and finance (data analytics). It is a powerful tool for data analysis, visualization, and algorithm development. MATLAB stands for Matrix Laboratory and was originally designed for numerical computing. It is pretty easy to use and learn (almost as easy as python IMO)
+MATLAB is commonly used in science, engineering, and finance (data analytics). MATLAB is good for data analysis, visualization, and algorithm development. MATLAB stands for Matrix Laboratory and was originally designed for numerical computing. It is pretty easy to use and learn (almost as easy as python IMO)
 
 ![ML logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcYjT0u3UeC9JcOE1K56xVeIDc5w9h6F13ow&usqp=CAU)
 
@@ -134,12 +134,12 @@ disp(['My name is ', name, ' and I am ', num2str(age), ' years old.']); % Output
 MATLAB provides a variety of data structures for storing and manipulating data. These include matrices, arrays, and tables. It also comes with built-in libraries and functions for performing mathematical operations, plotting data, and working with different file formats.
 
 ### Matrix Data Type:
-A matrix is a two-dimensional array of numbers that can be manipulated using mathematical operations such as addition, subtraction, and multiplication (like lin alg (MATH1503)). Matrices are one of the most commonly used data structures in MATLAB.
+A matrix is a two-dimensional array of numbers that can be manipulated using mathematical operations such as addition, subtraction, and multiplication (like lin alg (MATH1503)).
 
 For Example:
 
 ```MATLAB
-x = [1, 2, 3; 4, 5, 6; 7, 8, 9];
+m = [1, 2, 3; 4, 5, 6; 7, 8, 9];
 ```
 
 ### Array Data Type:
@@ -147,7 +147,7 @@ Arrays can be one-dimensional or multi-dimensional (similar to matrix) and can c
 For Example:
 
 ```MATLAB
-y = [1 2 3 4 5];
+a = [1 2 3 4 5];
 ```
 
 ### Table Data Type:
@@ -163,20 +163,20 @@ MATLAB has a variety of built-in libraries for performing mathematical operation
 
 MATLAB Math Library: Provides functions for performing mathematical operations such as trigonometry, logarithms, and matrix operations.
 
-MATLAB Plotting Library: Provides functions for creating 2D and 3D plots, histograms, and other visualizations.
+MATLAB Plotting Library: Provides functions for creating 2D and 3D plots, charts, graphs, and more visualizations.
 
 MATLAB File Input/Output Library: Provides functions for working with different file formats such as CSV, Excel, and MAT files.
 
-Overall, MATLAB provides a wide range of data structures and libraries that make it a powerful tool for scientific computing, data analysis, and visualization.
+Overall, MATLAB provides a wide range of data structures and libraries that make it powerful for scientific computing, data analysis, and visualization.
 
 ## Supported Paradigms
 MATLAB is designed specifically for numerical computing.n MATLAB supports a variety of programming paradigms, including procedural, object-oriented, and functional programming.
 
-### Procedural Programming
-Procedural programming is a programming paradigm that involves writing a sequence of instructions for the computer to follow. It is a straightforward way of solving problems and is commonly used for small programs or scripts. MATLAB supports procedural programming and provides many built-in functions for performing mathematical operations.
-
 ### Object-Oriented Programming
 Object-oriented programming is a programming paradigm that revolves around objects. Objects have properties and methods that define their behaviour. MATLAB supports object-oriented programming, allowing you to create classes and objects that can be reused across multiple projects.
+
+### Procedural Programming
+Procedural programming is a programming paradigm that involves writing a sequence of instructions for the computer to follow. It is a straightforward way of solving problems and is commonly used for small programs or scripts. MATLAB supports procedural programming and provides many built-in functions for performing mathematical operations.
 
 ### Functional Programming
 Functional programming is a programming paradigm that focuses on using functions to solve problems. It emphasizes higher-order functions and recursion. MATLAB provides many built-in functions for performing numerical computations, and also supports functional programming constructs like anonymous functions and function handles.
