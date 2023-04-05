@@ -207,5 +207,20 @@ I enjoyed the MATLAB section, the assignments were enjoyable and cool to learn a
 
 ### Data Structures and libs
 
+[MathWorks Matrices/arrays](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html)
+
+[MathWorks tables](https://www.mathworks.com/help/matlab/tables.html)
+
+[MathWorks plotting](https://www.mathworks.com/products/matlab/plot-gallery.html)
+
+[MathWorks Datatypes](https://www.mathworks.com/help/matlab/data-types.html)
+
+[TutorialSprint Datatypes](https://www.tutorialspoint.com/matlab/matlab_data_types.htm)
 
 ### Paradigms
+
+[CDSlab](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html)
+
+[MathWorks OOP](https://www.mathworks.com/products/matlab/object-oriented-programming.html)
+
+[MAthWorks Functional](https://blogs.mathworks.com/loren/2013/01/24/introduction-to-functional-programming-with-anonymous-functions-part-2/)
