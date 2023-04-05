@@ -16,10 +16,15 @@ MATLAB supports a variety of operators.
 Arithmetic operators in MATLAB perform basic mathematical operations on numeric values. Some common arithmetic operators in MATLAB are:
 
 Addition: +
+
 Subtraction: -
+
 Multiplication: *
+
 Division: /
+
 Exponentiation: ^
+
 For example:
 
 ```MATLAB
@@ -37,10 +42,15 @@ disp(x ^ y); % Output: 25
 Assignment operators in MATLAB are used to assign values to variables. Some common assignment operators in MATLAB are:
 
 Assignment: =
+
 Addition assignment: +=
+
 Subtraction assignment: -=
+
 Multiplication assignment: *=
+
 Division assignment: /=
+
 For example:
 
 ```MATLAB
@@ -54,8 +64,11 @@ disp(x); % Output: 7
 Logical operators in MATLAB perform logical operations on values. Some common logical operators in MATLAB are:
 
 AND: &
+
 OR: |
+
 NOT: ~
+
 For example:
 
 ```MATLAB
@@ -71,9 +84,13 @@ disp(~(x > 3)); % Output: false
 MATLAB has a few keywords used to define variables:
 
 function: Used to define a function in MATLAB
+
 for: Used for loops
+
 while: Used for loops
+
 if: Used for conditional statements
+
 end: ends functions, loops, conditionals, etc...
 
 MATLAB also has several built-in functions and libraries, such as plot for creating plots, and solve for solving equations.
@@ -82,10 +99,15 @@ MATLAB also has several built-in functions and libraries, such as plot for creat
 In MATLAB, file I/O is handled through the use of file functions, such as:
 
 fopen(): This function is used to open a file for reading or writing.
+
 fprintf(): This function is used to write data to a file.
+
 fread(): This function is used to read data from a file.
-String Formatting
+
+### String Formatting
+
 MATLAB supports string arrays and string manipulation. Strings can be concatenated using + and can be indexed using parentheses. Here's an example:
+
 disp(): prints/outputs strings
 
 ```MATLAB
@@ -94,8 +116,9 @@ age = 25;
 
 disp(['My name is ', name, ' and I am ', num2str(age), ' years old.']); % Output: My name is John and I am 25 years old.
 ```
+
 ## Data Structures and Libraries
-MATLAB provides a variety of data structures for storing and manipulating data. These include matrices, arrays, cells, structures, and tables. It also comes with built-in libraries and functions for performing mathematical operations, plotting data, and working with different file formats.
+MATLAB provides a variety of data structures for storing and manipulating data. These include matrices, arrays, and tables. It also comes with built-in libraries and functions for performing mathematical operations, plotting data, and working with different file formats.
 
 ### Matrix Data Type:
 A matrix is a two-dimensional array of numbers that can be manipulated using mathematical operations such as addition, subtraction, and multiplication. Matrices are one of the most commonly used data structures in MATLAB.
@@ -110,7 +133,7 @@ An array is a collection of elements of the same data type. Arrays can be one-di
 For Example:
 
 ```MATLAB
-y = [1, 2, 3, 4, 5];
+y = [1 2 3 4 5];
 ```
 
 ### Table Data Type:
@@ -125,7 +148,9 @@ t = table([1;2;3], {'M';'F';'F'}, [30;25;40], 'VariableNames', {'ID', 'Gender', 
 MATLAB has a variety of built-in libraries for performing mathematical operations, plotting data, and working with different file formats. Some commonly used libraries include:
 
 MATLAB Math Library: Provides functions for performing mathematical operations such as trigonometry, logarithms, and matrix operations.
+
 MATLAB Plotting Library: Provides functions for creating 2D and 3D plots, histograms, and other visualizations.
+
 MATLAB File Input/Output Library: Provides functions for working with different file formats such as CSV, Excel, and MAT files.
 
 Overall, MATLAB provides a wide range of data structures and libraries that make it a powerful tool for scientific computing, data analysis, and visualization.
