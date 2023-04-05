@@ -188,7 +188,24 @@ I enjoyed the MATLAB section, the assignments were enjoyable and cool to learn a
 
 ## References
 ### Intro/Under the Hood
+
 [MathWorks](https://www.mathworks.com/discovery/what-is-matlab.html#:~:text=MATLAB%C2%AE%20is%20a%20programming,natural%20expression%20of%20computational%20mathematics.)
+
+[MathWorks/DataAnalysis](https://www.mathworks.com/products/matlab/data-analysis.html)
+
+[NorthWestern Uni](https://www.mccormick.northwestern.edu/documents/students/undergraduate/introduction-to-matlab.pdf)
+
+[TutorialsPoint](https://www.tutorialspoint.com/matlab/index.htm)
+
 ### S & S
+
+[TutorialSprint](https://www.tutorialspoint.com/matlab/matlab_syntax.htm)
+
+[Geeks4Geeks](https://www.geeksforgeeks.org/matlab-syntax/)
+
+[MathWorks Basic Function reference](https://www.mathworks.com/content/dam/mathworks/fact-sheet/matlab-basic-functions-reference.pdf)
+
 ### Data Structures and libs
+
+
 ### Paradigms
