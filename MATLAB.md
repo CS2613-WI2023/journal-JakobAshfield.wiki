@@ -5,7 +5,7 @@ MATLAB is a programming language that is widely used in science, engineering, an
 
 ## Syntax and Semantics
 
-[image](address)
+![Unfunny image](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwgKxyIgkPLRUbn4BYnrV_BHAc9DAtZh_lbQ&usqp=CAU)
 
 MATLAB has a syntax that is optimized for matrix operations and numerical computations. It has a simple syntax. In MATLAB, semicolons are used to end a line (like java), and parentheses are used to define the order of operations. 
 
