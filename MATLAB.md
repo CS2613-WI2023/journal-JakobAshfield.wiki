@@ -94,3 +94,38 @@ age = 25;
 
 disp(['My name is ', name, ' and I am ', num2str(age), ' years old.']); % Output: My name is John and I am 25 years old.
 ```
+## Data Structures and Libraries
+MATLAB provides a variety of data structures for storing and manipulating data. These include matrices, arrays, cells, structures, and tables. It also comes with built-in libraries and functions for performing mathematical operations, plotting data, and working with different file formats.
+
+### Matrix Data Type:
+A matrix is a two-dimensional array of numbers that can be manipulated using mathematical operations such as addition, subtraction, and multiplication. Matrices are one of the most commonly used data structures in MATLAB.
+For Example:
+
+```MATLAB
+x = [1, 2, 3; 4, 5, 6; 7, 8, 9];
+```
+
+### Array Data Type:
+An array is a collection of elements of the same data type. Arrays can be one-dimensional or multi-dimensional and can contain numbers, characters, or logical values.
+For Example:
+
+```MATLAB
+y = [1, 2, 3, 4, 5];
+```
+
+### Table Data Type:
+A table is a data type that can store data in rows and columns, similar to a spreadsheet. Tables can contain a mix of data types and can be sorted, filtered, and manipulated using various functions.
+For Example:
+
+```MATLAB
+t = table([1;2;3], {'M';'F';'F'}, [30;25;40], 'VariableNames', {'ID', 'Gender', 'Age'});
+```
+
+### Libraries
+MATLAB has a variety of built-in libraries for performing mathematical operations, plotting data, and working with different file formats. Some commonly used libraries include:
+
+MATLAB Math Library: Provides functions for performing mathematical operations such as trigonometry, logarithms, and matrix operations.
+MATLAB Plotting Library: Provides functions for creating 2D and 3D plots, histograms, and other visualizations.
+MATLAB File Input/Output Library: Provides functions for working with different file formats such as CSV, Excel, and MAT files.
+
+Overall, MATLAB provides a wide range of data structures and libraries that make it a powerful tool for scientific computing, data analysis, and visualization.
